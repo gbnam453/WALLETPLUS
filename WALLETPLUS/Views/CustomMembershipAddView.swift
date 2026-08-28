@@ -222,7 +222,7 @@ struct CustomMembershipAddView: View {
         let brandQuery = customBrand.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) ?? ""
 
         guard let url = URL(string:
-            "http://gbnam453.iptime.org:21021/pass" +
+            "https://walletplus.gbnam.dev/pass" +
             "?passtype=\(type)" +
             "&username=\(queryName)" +
             "&cardnumber=\(cardNumber)" +
