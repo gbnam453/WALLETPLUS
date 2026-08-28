@@ -1,0 +1,47 @@
+.DS_Store
+.idea/
+WALLETPLUS/
+
+# Environment and local-only configuration
+.env
+.env.local
+.env.*.local
+local.properties
+application-local.properties
+application-prod.properties
+
+# Dependency and build output
+node_modules/
+dist/
+dist-ssr/
+build/
+target/
+out/
+bin/
+.gradle/
+.gradle-local/
+.cxx/
+.kotlin/
+coverage/
+
+# Logs and temporary files
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+~$*
+
+# Local credentials, certificates, signing material, and release artifacts
+*.p8
+*.p12
+*.pem
+*.key
+*.jks
+*.keystore
+*.mobileprovision
+*.aab
+*.apk
+*.ipa
+AuthKey_*.p8
+KeyStore.jks
