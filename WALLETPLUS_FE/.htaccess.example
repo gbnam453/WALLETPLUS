@@ -1,0 +1,13 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  
+  # API 요청은 백엔드로 프록시 (Apache의 경우 별도 설정 필요)
+  # RewriteRule ^api/(.*)$ http://localhost:22011/api/$1 [P,L]
+  
+  # SPA 라우팅: 모든 요청을 index.html로 리다이렉트
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . /index.html [L]
+</IfModule>
+

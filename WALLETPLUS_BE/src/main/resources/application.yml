@@ -1,0 +1,29 @@
+pass:
+  p12:
+    password: ${WALLETPLUS_P12_PASSWORD:}
+    paths:
+      kt:              pass-com.gbnam.walletplus.kt.p12
+      skt:             pass-com.gbnam.walletplus.skt.p12
+      uplus:           pass-com.gbnam.walletplus.uplus.p12
+      gs25:            pass-com.gbnam.walletplus.gs25.p12
+      cu:              pass-com.gbnam.walletplus.cu.p12
+      7eleven:         pass-com.gbnam.walletplus.7eleven.p12
+      emart24:         pass-com.gbnam.walletplus.emart24.p12
+      megabox:         pass-com.gbnam.walletplus.megabox.p12
+      cgv:             pass-com.gbnam.walletplus.cgv.p12
+      lottecinema:     pass-com.gbnam.walletplus.lottecinema.p12
+      paik:            pass-com.gbnam.walletplus.paik.p12
+      megacoffee:      pass-com.gbnam.walletplus.megacoffee.p12
+      costco:          pass-com.gbnam.walletplus.costco.p12
+      lpoint:          pass-com.gbnam.walletplus.lpoint.p12
+      happypoint:      pass-com.gbnam.walletplus.happypoint.p12
+      cjone:           pass-com.gbnam.walletplus.cjone.p12
+      okcashbag:       pass-com.gbnam.walletplus.okcashbag.p12
+      customblue:      pass-com.gbnam.walletplus.customblue.p12
+      customwhite:     pass-com.gbnam.walletplus.customwhite.p12
+  team-id:            "7NNWCL6Q63"
+  pass-type-id:       "pass.com.gbnam.walletplus"
+  organization-name:  "WalletPlus"
+
+server:
+  port: 22011

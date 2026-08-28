@@ -1,0 +1,131 @@
+.membership-card {
+  color: var(--fg-color);
+  border-radius: 18px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  display: block;
+  background: var(--bottom-color);
+  width: 100%;
+  /* 카드 비율: 1.58:1 (가로:세로) */
+  aspect-ratio: 1.58 / 1;
+  /* 아주 약한 그림자 효과 */
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+/* 상단 투톤 영역 (이미지와 제목이 있는 부분) */
+.membership-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 50px;
+  background: var(--top-color);
+  z-index: 0;
+}
+
+/* 카드 내부 레이아웃 */
+.card-inner {
+  width: 100%;
+  height: 50px; /* 상단 영역만 차지 */
+  padding: 0 18px;
+  position: relative;
+  z-index: 10;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  top: 0;
+  left: 0;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 왼쪽 상단: 로고 (480x150 비율 유지) */
+.card-logo-container {
+  position: absolute;
+  top: 50%;
+  left: 18px;
+  transform: translateY(-50%);
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  z-index: 11;
+}
+
+.card-logo {
+  height: 36px;
+  width: auto;
+  max-width: 115px; /* 36 * (480/150) = 115.2px */
+  object-fit: contain;
+  object-position: left center;
+  transition: transform 0.15s ease;
+  display: block;
+}
+
+/* 우측 상단: 추가하기 버튼 */
+.card-add-container {
+  position: absolute;
+  top: 50%;
+  right: 18px;
+  transform: translateY(-50%);
+  z-index: 11;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  height: 36px;
+}
+
+.card-add-text {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+  line-height: 36px;
+  color: var(--fg-color);
+  white-space: nowrap;
+}
+
+.card-add-arrow {
+  color: var(--fg-color);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* 하단: 스트립 이미지 (930x369 비율 유지) */
+.card-strip-container {
+  position: absolute;
+  top: 50px; /* 상단 투톤 영역 아래부터 시작 */
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 2;
+  overflow: hidden;
+  padding: 8px 18px;
+  background: var(--bottom-color);
+  box-sizing: border-box;
+}
+
+.card-strip {
+  width: 100%;
+  height: calc(100% - 16px); /* 상하 패딩 제외 */
+  max-height: 80%; /* 최대 높이 제한 */
+  object-fit: contain;
+  object-position: center center;
+  display: block;
+  transform: translateY(-15px);
+}
+
+/* 클릭/호버 시 스케일 변형 제거 */
+.membership-card:active {
+  transform: none;
+}

@@ -1,0 +1,129 @@
+.pass-preview {
+  background: var(--bg-color);
+  color: var(--text-color);
+  border-radius: 18px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 400px;
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: border-color 0.15s ease;
+}
+
+.dark .pass-preview {
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+/* 로고 섹션 - 왼쪽 상단 */
+.pass-logo-section {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.pass-logo {
+  height: 40px;
+  width: auto;
+  max-width: 150px;
+  object-fit: contain;
+  object-position: left center;
+  display: block;
+}
+
+/* 스트립 이미지 섹션 - 중앙 */
+.pass-strip-section {
+  width: 100%;
+  margin: 60px auto 24px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+.pass-strip-image {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  border-radius: 12px;
+}
+
+/* 정보 섹션 - 이름과 카드번호 좌우 배치 */
+.pass-info-section {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 24px;
+  z-index: 2;
+}
+
+.pass-name,
+.pass-card-number {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.pass-label {
+  font-size: 12px;
+  opacity: 0.8;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.pass-value {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+}
+
+/* 바코드 섹션 - 하단 중앙 */
+.pass-barcode-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-top: auto;
+  padding: 16px;
+  background: #ffffff;
+  border-radius: 12px;
+  z-index: 3;
+}
+
+.pass-barcode-canvas {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (min-width: 1025px) {
+  .pass-preview {
+    border-radius: 20px;
+    min-height: 450px;
+    padding: 28px;
+  }
+  
+  .pass-logo {
+    height: 44px;
+    max-width: 160px;
+  }
+  
+  .pass-strip-image {
+    max-width: 320px;
+  }
+  
+  .pass-value {
+    font-size: 20px;
+  }
+}
